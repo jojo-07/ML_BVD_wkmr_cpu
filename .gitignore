@@ -1,0 +1,15 @@
+*.out
+*.d
+*.o
+main
+*.csv
+*.data
+*.old
+include/
+lib/
+*.onnx
+*.Identifier
+myenv/
+Data_processed/*.txt
+pyml_temp.onnx
+.vscode/
